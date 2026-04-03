@@ -1,10 +1,6 @@
 {
   "name": "@atikenny/agi",
   "private": true,
-  "engines": {
-    "node": "24"
-  },
-  "packageManager": "yarn@4.13.0",
   "workspaces": [
     "packages/*"
   ],
@@ -16,5 +12,9 @@
   "devDependencies": {
     "oxfmt": "^0.41.0",
     "oxlint": "^1.56.0"
-  }
+  },
+  "engines": {
+    "node": "24"
+  },
+  "packageManager": "yarn@4.13.0"
 }

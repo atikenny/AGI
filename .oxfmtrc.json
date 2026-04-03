@@ -1,5 +1,5 @@
 {
-  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "$schema": "./.yarn/unplugged/oxfmt-npm-0.41.0-022ff21ed8/node_modules/oxfmt/configuration_schema.json",
   "ignorePatterns": [".yarn", "packages/coffee.chealt.com/data"],
   "semi": true,
   "singleQuote": true,

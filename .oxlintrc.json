@@ -1,5 +1,5 @@
 {
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "$schema": "./.yarn/unplugged/oxlint-virtual-3c876cc54f/node_modules/oxlint/configuration_schema.json",
   "plugins": [],
   "rules": {
     "arrow-body-style": "error",
@@ -100,18 +100,12 @@
     "prefer-template": "error",
     "radix": "error",
     "require-unicode-regexp": "error",
-    "strict": [
-      "error",
-      "global"
-    ],
+    "strict": ["error", "global"],
     "symbol-description": "error",
     "unicode-bom": "error",
     "wrap-iife": "error",
     "import/default": "error",
-    "yoda": [
-      "error",
-      "never"
-    ]
+    "yoda": ["error", "never"]
   },
   "overrides": [],
   "env": {
@@ -120,10 +114,5 @@
     "es2024": true,
     "builtin": true
   },
-  "ignorePatterns": [
-    "node_modules",
-    ".yarn",
-    ".*",
-    "**/dist"
-  ]
+  "ignorePatterns": ["node_modules", ".yarn", ".*", "**/dist"]
 }
