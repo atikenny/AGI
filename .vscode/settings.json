@@ -1,0 +1,11 @@
+{
+  "cSpell.words": [
+    "atikenny",
+    "oxfmt",
+    "oxlint"
+  ],
+  "search.exclude": {
+    "**/.yarn": true,
+    "**/.pnp.*": true
+  }
+}
